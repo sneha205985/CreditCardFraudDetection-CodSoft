@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Data (exclude raw dataset from repo)
+data/
+
+# Model artifacts
+models/
+!models/model_rf__oversample.joblib
+
+# Reports and plots
+reports/
+
+# OS
+.DS_Store
